@@ -41,3 +41,11 @@ cmake --build build --config Release
 Copy build/Release/CyberSpeedometer.asi into plugins. The textures are included. To regenerate them on Windows, run src/Bake.ps1 in PowerShell 7. For simulated HUD checks, concatenate src/mock.lua, scripts/CyberSpeedometer.luau and src/check.lua in that order and run as one Lua 5.1 script.
 
 [RadioWheel notice](LICENSE-RadioWheel.txt) · [VISE notice](LICENSE-VISE.txt). These notices cover their respective components.
+
+## Support my work
+
+If you enjoy CyberSpeedometer, you can support development with any amount of **Bitcoin (BTC, on-chain)**. Thank you!
+
+```text
+bc1q8pf50995qezdpjhgcsqpgt69fhaq9w72f8xyxa
+```
