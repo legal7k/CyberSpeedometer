@@ -1,0 +1,13 @@
+/build/
+/SDK/
+*.asi
+*.lib
+*.dll
+*.pdb
+*.log
+*.zip
+*.dmp
+*.ttf
+*.otf
+*.env
+.vs/
